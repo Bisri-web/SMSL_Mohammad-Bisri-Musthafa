@@ -43,7 +43,7 @@ docker compose up -d
 Akses:
 
 - Prometheus: `http://localhost:9090`
-- Grafana: `http://localhost:3000`
+- Grafana: `http://localhost:3000` (buat password administrator lokal melalui variabel `GF_SECURITY_ADMIN_PASSWORD`; jangan commit `.env`)
 
 Prometheus memantau lima metrik inference utama: request count, request latency, prediction count, in-progress requests, dan model loaded.
 
