@@ -1,0 +1,6 @@
+Submission SMSML — mbisri18
+
+1. Eksperimen: Eksperimen_SML_mbisri18.txt
+2. Membangun model: Membangun_model/
+3. Workflow CI: Workflow-CI.txt
+4. Monitoring dan Logging: Monitoring dan Logging/

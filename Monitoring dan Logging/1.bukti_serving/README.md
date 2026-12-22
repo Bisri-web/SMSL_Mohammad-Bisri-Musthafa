@@ -1,0 +1,1 @@
+`serving_health.jpg` adalah screenshot aktual endpoint serving lokal. API diuji di `/health`, `/predict`, dan `/metrics`; model dimuat dari `Membangun_model/artifacts/model.joblib`.

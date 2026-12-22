@@ -1,0 +1,9 @@
+name: telco-churn-mbisri18
+
+conda_env: conda.yaml
+
+entry_points:
+  main:
+    parameters:
+      data_path: {type: path, default: data_preprocessing/telco_churn_preprocessed.csv}
+    command: 'python modelling.py --data {data_path}'

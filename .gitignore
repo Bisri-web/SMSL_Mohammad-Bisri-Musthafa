@@ -1,0 +1,12 @@
+__pycache__/
+*.py[cod]
+*.log
+.env
+
+# MLflow local runtime tracking and generated caches
+Membangun_model/mlflow.db
+Membangun_model/mlruns/
+Workflow-CI/MLProject/mlflow.db
+Workflow-CI/MLProject/mlruns/
+Workflow-CI/MLProject/ci_tracking.db
+Workflow-CI/MLProject/ci_tracking/

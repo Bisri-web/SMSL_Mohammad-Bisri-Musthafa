@@ -1,0 +1,31 @@
+apiVersion: 1
+groups:
+  - orgId: 1
+    name: telco-churn-serving
+    folder: ML Monitoring
+    interval: 1m
+    rules:
+      - uid: telco-high-p95-latency
+        title: Telco API high p95 latency
+        condition: A
+        data:
+          - refId: A
+            relativeTimeRange:
+              from: 300
+              to: 0
+            datasourceUid: prometheus
+            model:
+              datasource:
+                type: prometheus
+                uid: prometheus
+              expr: histogram_quantile(0.95, sum(rate(ml_inference_duration_seconds_bucket[5m])) by (le)) > 1
+              instant: true
+              refId: A
+        noDataState: NoData
+        execErrState: Error
+        for: 2m
+        annotations:
+          summary: "Inference API p95 latency has exceeded 1 second for 2 minutes."
+          description: "Check the local model-serving process and host resources."
+        labels:
+          severity: warning
