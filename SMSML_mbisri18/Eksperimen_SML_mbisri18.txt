@@ -1,0 +1,11 @@
+Eksperimen_SML_mbisri18
+
+- Nama repository lokal: Eksperimen_SML_mbisri18
+- Username Dicoding: mbisri18
+- Dataset: Telco Customer Churn (`WA_Fn-UseC_-Telco-Customer-Churn.csv`)
+- Raw data: Eksperimen_SML_mbisri18/data_raw/
+- Notebook: Eksperimen_SML_mbisri18/preprocessing/Eksperimen_mbisri18.ipynb
+- Otomatisasi: Eksperimen_SML_mbisri18/preprocessing/automate_mbisri18.py
+- Data siap latih: Eksperimen_SML_mbisri18/preprocessing/telco_churn_preprocessed.csv
+
+Notebook mencakup data loading, EDA, preprocessing manual, dan penyimpanan dataset. Skrip Python mereplikasi semua tahap preprocessing secara otomatis.

@@ -1,0 +1,7 @@
+Tracking server: Local MLflow Tracking UI.
+
+Backend yang digunakan: SQLite (`mlflow.db`) untuk menyiapkan tracking lokal yang stabil.
+Command: `mlflow ui --backend-store-uri sqlite:///mlflow.db --host 127.0.0.1 --port 5000`
+
+Experiment: `Telco-Customer-Churn-mbisri18`
+Run tuning: model RandomForest dengan RandomizedSearchCV, manual logging metrik, parameter, model, confusion matrix, dan classification report.

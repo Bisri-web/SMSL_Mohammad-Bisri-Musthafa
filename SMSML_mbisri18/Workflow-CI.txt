@@ -1,0 +1,11 @@
+Workflow-CI
+
+- MLProject: Workflow-CI/MLProject/
+- MLflow entrypoint: Workflow-CI/MLProject/modelling.py
+- Environment: Workflow-CI/MLProject/conda.yaml
+- MLflow project descriptor: Workflow-CI/MLProject/MLProject
+- Dataset preprocessed: Workflow-CI/MLProject/data_preprocessing/telco_churn_preprocessed.csv
+- GitHub Actions: .github/workflows/retrain.yml
+- Standalone CI layout: Workflow-CI/.github/workflows/retrain.yml
+
+Workflow menjalankan MLflow Project pada event push yang menyentuh MLProject atau manual dispatch, lalu mengunggah database MLflow serta artifacts sebagai GitHub Actions artifact.
